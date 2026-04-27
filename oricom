@@ -1,0 +1,2 @@
+chmod +x $1.sh
+mv $1.sh ~/bin/$1

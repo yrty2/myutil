@@ -1,0 +1,7 @@
+if [ -f "$1.cpp" ];then
+    rm $1
+    g++ $1.cpp -lncurses -o $1
+    ./$1
+else
+    echo "ファイル$1.cppは存在しません！"
+fi
